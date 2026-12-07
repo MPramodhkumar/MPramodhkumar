@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title description">
+  <title id="title">Pramodh Kumar</title>
+  <desc id="description">Backend engineering, applied AI, and workflow automation</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D1A"/>
+      <stop offset="0.58" stop-color="#111A31"/>
+      <stop offset="1" stop-color="#20143B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="270" rx="22" fill="url(#background)"/>
+  <circle cx="1030" cy="40" r="290" fill="url(#glow)"/>
+  <path d="M780 0h420M840 0v270M930 0v270M1020 0v270M1110 0v270M1200 90H780M1200 180H780" fill="none" stroke="#A5B4FC" stroke-opacity="0.07"/>
+  <rect x="64" y="61" width="6" height="146" rx="3" fill="url(#accent)"/>
+  <text x="96" y="127" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.4">Pramodh Kumar</text>
+  <text x="98" y="166" fill="#C7D2FE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="2.1">BACKEND ENGINEERING  /  APPLIED AI  /  AUTOMATION</text>
+  <path d="M98 193h112" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="98" y="226" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="0.8">Designing dependable software, from API to deployment.</text>
+  <circle cx="1075" cy="133" r="39" fill="#0B1020" stroke="#818CF8" stroke-opacity="0.6"/>
+  <circle cx="1075" cy="133" r="30" fill="none" stroke="#60A5FA" stroke-opacity="0.38"/>
+  <text x="1075" y="143" fill="#E0E7FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="-1">PK</text>
+</svg>
