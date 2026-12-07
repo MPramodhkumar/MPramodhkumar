@@ -1,30 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
   <title id="title">Pramodh Kumar</title>
-  <desc id="description">Backend engineering, applied AI, and workflow automation</desc>
+  <desc id="description">Backend engineering, applied AI, and workflow automation. Click to visit the interactive portfolio.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080D1A"/>
-      <stop offset="0.58" stop-color="#111A31"/>
-      <stop offset="1" stop-color="#20143B"/>
+      <stop offset="0" stop-color="#08111F"/>
+      <stop offset="0.56" stop-color="#11182D"/>
+      <stop offset="1" stop-color="#211333"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60A5FA"/>
-      <stop offset="1" stop-color="#A78BFA"/>
+      <stop offset="0" stop-color="#51C8FF"/>
+      <stop offset="0.52" stop-color="#9B7BFF"/>
+      <stop offset="1" stop-color="#FF7E9D"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.25"/>
-      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    <radialGradient id="violetGlow">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="cyanGlow">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
   </defs>
-  <rect width="1200" height="270" rx="22" fill="url(#background)"/>
-  <circle cx="1030" cy="40" r="290" fill="url(#glow)"/>
-  <path d="M780 0h420M840 0v270M930 0v270M1020 0v270M1110 0v270M1200 90H780M1200 180H780" fill="none" stroke="#A5B4FC" stroke-opacity="0.07"/>
-  <rect x="64" y="61" width="6" height="146" rx="3" fill="url(#accent)"/>
-  <text x="96" y="127" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.4">Pramodh Kumar</text>
-  <text x="98" y="166" fill="#C7D2FE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="2.1">BACKEND ENGINEERING  /  APPLIED AI  /  AUTOMATION</text>
-  <path d="M98 193h112" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="98" y="226" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="0.8">Designing dependable software, from API to deployment.</text>
-  <circle cx="1075" cy="133" r="39" fill="#0B1020" stroke="#818CF8" stroke-opacity="0.6"/>
-  <circle cx="1075" cy="133" r="30" fill="none" stroke="#60A5FA" stroke-opacity="0.38"/>
-  <text x="1075" y="143" fill="#E0E7FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="-1">PK</text>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <circle cx="1020" cy="28" r="300" fill="url(#violetGlow)"/>
+  <circle cx="760" cy="300" r="245" fill="url(#cyanGlow)"/>
+  <path d="M745 0h455M805 0v300M900 0v300M995 0v300M1090 0v300M1200 75H745M1200 150H745M1200 225H745" fill="none" stroke="#C4B5FD" stroke-opacity="0.07"/>
+  <rect x="64" y="70" width="6" height="160" rx="3" fill="url(#accent)"/>
+  <text x="96" y="133" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Pramodh Kumar</text>
+  <text x="98" y="174" fill="#D9D5FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.8">BACKEND  /  SOFTWARE ENGINEERING  /  APPLIED AI</text>
+  <path d="M98 199h148" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="98" y="232" fill="#B5C2D6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="0.3">Building dependable APIs and practical AI workflows.</text>
+  <text x="98" y="263" fill="#67D5FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">CLICK TO EXPLORE THE INTERACTIVE PORTFOLIO  ↗</text>
+  <g transform="translate(825 70)">
+    <rect width="300" height="160" rx="18" fill="#0A1020" fill-opacity="0.78" stroke="#A78BFA" stroke-opacity="0.34"/>
+    <circle cx="27" cy="27" r="4" fill="#FF7E9D"/>
+    <circle cx="42" cy="27" r="4" fill="#FBBF24"/>
+    <circle cx="57" cy="27" r="4" fill="#59E3C0"/>
+    <path d="M24 50h252" stroke="#94A3B8" stroke-opacity="0.16"/>
+    <text x="26" y="83" fill="#8BE9FF" font-family="Consolas, Menlo, monospace" font-size="17">&lt;build</text>
+    <text x="94" y="83" fill="#C4B5FD" font-family="Consolas, Menlo, monospace" font-size="17">useful</text>
+    <text x="151" y="83" fill="#FF9AB0" font-family="Consolas, Menlo, monospace" font-size="17">things</text>
+    <text x="221" y="83" fill="#8BE9FF" font-family="Consolas, Menlo, monospace" font-size="17">/&gt;</text>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+      <rect x="24" y="105" width="72" height="31" rx="9" fill="#51C8FF" fill-opacity="0.12" stroke="#51C8FF" stroke-opacity="0.38"/>
+      <text x="60" y="125" fill="#8BE9FF">BACKEND</text>
+      <rect x="108" y="105" width="58" height="31" rx="9" fill="#9B7BFF" fill-opacity="0.13" stroke="#9B7BFF" stroke-opacity="0.42"/>
+      <text x="137" y="125" fill="#C4B5FD">AI</text>
+      <rect x="178" y="105" width="98" height="31" rx="9" fill="#FF7E9D" fill-opacity="0.12" stroke="#FF7E9D" stroke-opacity="0.4"/>
+      <text x="227" y="125" fill="#FF9AB0">AUTOMATION</text>
+    </g>
+  </g>
+  <circle cx="1157" cy="76" r="7" fill="#51C8FF" filter="url(#softGlow)"/>
+  <circle cx="1157" cy="76" r="3" fill="#8BE9FF"/>
+  <circle cx="780" cy="248" r="6" fill="#FF7E9D" filter="url(#softGlow)"/>
+  <circle cx="780" cy="248" r="3" fill="#FF9AB0"/>
 </svg>

@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Pramodh Kumar - Backend Engineering, Applied AI, and Automation" width="100%">
+  <a href="https://mpramodhkumar.github.io/portfolio-website/">
+    <img src="assets/profile-banner.svg" alt="Pramodh Kumar - explore the interactive portfolio for backend engineering, applied AI, and automation" width="100%">
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=900&lines=Backend+Developer+%7C+Software+Engineer+%7C+AI+Enthusiast;Building+reliable+APIs+and+practical+AI+workflows" alt="Backend Developer, Software Engineer, AI Enthusiast">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=67D5FF&center=true&vCenter=true&width=900&lines=Backend+Developer+%7C+Software+Engineer+%7C+AI+Enthusiast;Building+reliable+APIs+and+practical+AI+workflows" alt="Backend Developer, Software Engineer, AI Enthusiast">
 </p>
 
 <p align="center">
-  <a href="https://mpramodhkumar.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C6CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mpramodhkumar.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-Explore%20the%20new%20site-7C6CF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore the interactive portfolio"></a>
   <a href="https://www.linkedin.com/in/pramod-kumar-150105228/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:mpramodhkumar582@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-555B69?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/MPramodhkumar"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
